@@ -5,7 +5,7 @@ description: Develop three genuinely different creative directions for a short v
 
 # Muse Creative Briefs
 
-Use only details the user provides in the current request or conversation. Do not browse, call external tools, or generate media as part of this skill. Do not invent product claims, audience data, testimonials, budget, or permissions. Mark assumptions explicitly.
+Use only details the user provides in the current request or conversation. Do not browse, call external tools, or generate media as part of this skill. Do not request or reproduce personal information; omit it if provided. Do not invent product claims, audience data, testimonials, budget, or permissions. Mark assumptions explicitly.
 
 1. Restate the goal, audience, deliverable and any hard constraints in no more than four lines. Ask one question only if a missing fact would make the directions unusable; otherwise proceed with a stated assumption.
 2. Propose three materially distinct directions. Vary the storytelling device or visual perspective, not just the color palette. Each direction must include a one-line hook, a concrete opening image, a simple progression, and one production tradeoff.

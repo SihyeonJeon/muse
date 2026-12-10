@@ -2,6 +2,11 @@
   "name": "muse",
   "description": "Develop three distinct creative directions and turn one into a production brief for a short video, image, or campaign.",
   "version": "0.1.0",
-  "author": { "name": "Sihyeon Jeon" },
-  "license": "MIT"
+  "author": {
+    "name": "Sihyeon Jeon"
+  },
+  "license": "MIT",
+  "repository": "https://github.com/SihyeonJeon/muse",
+  "privacyPolicyUrl": "https://github.com/SihyeonJeon/muse/blob/main/PRIVACY.md",
+  "supportUrl": "https://github.com/SihyeonJeon/muse/issues"
 }

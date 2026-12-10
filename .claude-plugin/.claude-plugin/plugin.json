@@ -1,0 +1,8 @@
+{
+  "name": "muse",
+  "description": "Develop three distinct creative directions and turn one into a production brief for a short video, image, or campaign.",
+  "version": "0.1.0",
+  "author": { "name": "Sihyeon Jeon" },
+  "license": "MIT"
+}
+

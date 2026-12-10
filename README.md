@@ -13,4 +13,3 @@ Each direction includes a hook, opening image, progression, and production trade
 `.claude-plugin/plugin.json` defines the plugin. `skills/brief/SKILL.md` contains its single skill. Claude Code can load the checkout locally with `claude --plugin-dir .`.
 
 This independent creative-brief plugin is not affiliated with Meta or Anthropic. MIT licensed.
-

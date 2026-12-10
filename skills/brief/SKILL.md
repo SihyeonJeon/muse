@@ -18,4 +18,3 @@ Use only details the user provides in the current request or conversation. Do no
 Input: "Plan a 15-second portrait video for a small bookshop. One person, one location, no voiceover."
 
 Distinct directions: (1) a book travels from a shelf to a reader's hands, (2) three different faces are suggested by one person's reactions to a single passage, (3) the shop opens through a sequence of match cuts between geometric details. Recommend a direction against the actor, location, and sound constraints. For the first direction, a feasible outline is 0–3 s shelf reveal, 3–10 s the book moves through three framing changes, 10–15 s the reader opens it and a closing title appears. Treat any music rights as unresolved unless the user supplies them.
-
